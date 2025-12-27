@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Watch – Crunchtude</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-black text-white">
+
+<!-- PLAYER CONTAINER -->
+<div id="playerContainer" class="relative w-full max-w-3xl mx-auto mt-6">
+
+  <!-- VIDEO -->
+  <video
+    id="video"
+    class="w-full rounded-lg"
+    src="https://www.w3schools.com/html/mov_bbb.mp4"
+  ></video>
+
+  <!-- CONTROLS -->
+  <div id="controls"
+    class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-3 opacity-0 transition-opacity">
+
+    <!-- PROGRESS -->
+    <input
+      id="progress"
+      type="range"
+      value="0"
+      class="w-full mb-2"
+    />
+
+    <div class="flex items-center justify-between text-sm">
+
+      <div class="flex items-center gap-3">
+        <button id="playPause">▶</button>
+        <span id="time">0:00 / 0:00</span>
+      </div>
+
+      <button id="fullscreen">⛶</button>
+    </div>
+  </div>
+</div>
+
+<script src="../js/player.js"></script>
+</body>
+</html>
